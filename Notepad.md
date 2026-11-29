@@ -1,0 +1,1 @@
+The orphan and gap check should take place before design verification, and should influence the DI DFMEA iteration. How do I update the mermaid script to reflect this?
