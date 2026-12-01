@@ -36,7 +36,7 @@ timeline
 * **[Case Study 01: Hybrid Requirements & Risk Architecture in Cognition Cockpit (CCP)](case-studies/01-cockpit-tracing.md)**  
   *End-to-end bidirectional traceability, DFMEA-driven gap discovery, and pre-verification orphan gating for integrating acquired technology onto a legacy stimulation platform (ISO 14708 / ISO 13485 / ISO 14971).*
 
-* **Case Study 02: Non-Product Software Validation (21 CFR Part 11)** *(In Progress)* 
+* [**Case Study 02: Non-Product Software Validation (21 CFR Part 11)**](case-studies/02-part11-validation)
   *Risk-tiered validation architecture, audit trail verification, and unit-to-workflow test sequencing for laboratory analytical software (GAMP 5 / ISO 80002-2).*
 
 * **Case Study 03: Warranty Reliability Data Pipeline** *(In Progress)*  
