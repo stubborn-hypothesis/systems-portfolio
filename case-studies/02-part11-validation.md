@@ -102,12 +102,12 @@ stateDiagram-v2
 * **Atomic User Requirements (URS):** Defined clear, testable requirements covering analytical calculation accuracy, role-based access control (RBAC), immutable audit trails, and electronic signature manifestation (printed name, date/time stamp, and signature meaning).
 * **Adjacent System Dependency Matrix:** Explicitly mapped every workflow step that relied on external validated platforms—linking recipe revision governance to the **DMS Document Management System** and automated result ingestion to the **LIMS** validation package rather than re-validating external enterprise software from scratch.
 
-### Phase 2: Unit Test Design (IQ / OQ)
+### Phase 2: Unit Test Design
 Each URS line item was traced 1-to-1 to discrete unit test scripts verifying isolated software functions:
 * **Recipe Lock & Checksum Verification:** Confirmed that test scripts could only be authored by administrators, approved via DMS change control, and loaded in a read-only state during production runs—preventing analysts from modifying dosing increments or endpoint thresholds mid-test.
 * **Part 11 Electronic Signature & Audit Trail Checks:** Verified that raw titration curves, calculated results, and analyst re-authentication credentials were cryptographically bound together, and that any aborted run or failed login generated a permanent, time-stamped audit entry.
 
-### Phase 3: End-to-End Workflow & Negative Challenge Testing (PQ)
+### Phase 3: End-to-End Workflow & Negative Challenge Testing
 Once all unit protocols passed, execution advanced to full operational workflows mirroring production lot testing:
 * **Positive Production Simulation:** Executed full component-to-disposition runs verifying seamless recipe selection, automated titration, Part 11 signing, and accurate LIMS parsing into lot-release rules.
 * **Boundary & Negative Fault Injection:** Deliberately challenged the system with altered script checksums, mid-run network interruptions during LIMS transmission, expired analyst credentials, and unauthorized parameter edits—confirming the software failed safely and blocked unverified lot progression.
