@@ -20,7 +20,7 @@ timeline
         Heraeus Medical Components : Conflict — High-precision micro-component yield & process drift
                                    : Method — Statistical process control, tolerance stack-up & root-cause isolation           
 	section Reliability
-		Thermo King / Medtronic : Conflict — Design failure modes and legacy data stacks
+		Thermo King / Medtronic : Conflict — Design failure modes, test methods, and legacy data stacks
 								: Method — Cloud-based analytics platforms (Alteryx, Snowflake), automated statistical pipelines and machine learning; DFMEA
     section Design Controls
 	    Abbott / Boston Scientific : Conflict — Development lifecycle and the predicament of sustaining engineering (“the child is the parent of the adult”)
@@ -42,6 +42,6 @@ timeline
 * [**Case Study 03: Warranty Reliability Data Pipeline**](case-studies/03-warranty-pipeline)
   *Automated ETL and statistical reliability pipeline transitioning fragmented Excel/Access trackers into Alteryx, R, and SQL with censored Weibull modeling ($B_{10}$ life, $\beta$ shape parameters).*
 
-* **Case Study 04: Hardware-in-the-Loop (HIL) Automation & Enterprise AI Governance** *(In Progress)*  
-  *Arduino/Python automated hardware test bench state machine and enterprise AI model-risk governance framework.*
+* [**Case Study 04: Hardware-in-the-Loop (HIL) Automation** ](case-studies/04-HIL-method-validation)
+  *Arduino/Python automated hardware test bench for reliability requirements, and test method validation.*
 

@@ -24,7 +24,7 @@ Saint Paul, Minnesota | [Download Printable PDF (v3.0)](../assets/docs/Jeremy_Tu
 
 ### **Prior Medical Device & Precision Manufacturing Roles** *(Abbott, Medtronic, Thermo King, Heraeus)*
 *2017 - 2024 | multiple MN locations*
-* **Catheter & Mapping System Hardware (Abbott / Medtronic 2022 - 2024):** Executed hardware design verification for electrophysiology catheters interfacing with cardiac mapping systems under ISO 10555 and IEC 60601 standards; built Arduino/Python Hardware-in-the-Loop (HIL) verification benches.
+* **Catheter & Mapping System Hardware (Abbott / Medtronic 2022 - 2024):** Executed hardware design verification for electrophysiology catheters interfacing with cardiac mapping systems under ISO 10555 and IEC 60601 standards; built Arduino/Python Hardware-in-the-Loop (HIL) verification bench.
 * **Non-Product Software Validation (21 CFR Part 11):** Executed unit, workflow, and boundary/negative validation protocols for laboratory analytical software, enforcing audit trail and electronic signature compliance.
 * **Warranty Reliability Pipeline (Thermo King 2021):** Architected an automated Alteryx, R, and SQL pipeline replacing disparate Excel/Access trackers with censored Weibull reliability modeling ($B_{10}$ life) to trigger proactive warranty models.
 * **Manufacturing Quality & Process Systems (Heraeus 2017 - 2021):** Led root cause investigations, gauge R&R / measurement system analysis, and process capability improvements across high-precision component lines.
