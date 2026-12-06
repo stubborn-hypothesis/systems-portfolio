@@ -39,7 +39,7 @@ timeline
 * [**Case Study 02: Non-Product Software Validation (21 CFR Part 11)**](case-studies/02-part11-validation)
   *Risk-tiered validation architecture, audit trail verification, and unit-to-workflow test sequencing for laboratory analytical software (GAMP 5 / ISO 80002-2).*
 
-* **Case Study 03: Warranty Reliability Data Pipeline** *(In Progress)*  
+* [**Case Study 03: Warranty Reliability Data Pipeline**](case-studies/03-warranty-pipeline)
   *Automated ETL and statistical reliability pipeline transitioning fragmented Excel/Access trackers into Alteryx, R, and SQL with censored Weibull modeling ($B_{10}$ life, $\beta$ shape parameters).*
 
 * **Case Study 04: Hardware-in-the-Loop (HIL) Automation & Enterprise AI Governance** *(In Progress)*  
