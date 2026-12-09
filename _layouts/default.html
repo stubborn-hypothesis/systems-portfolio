@@ -20,21 +20,21 @@
     <div class="container-lg px-3 my-5 markdown-body">
       {{ content }}
     </div>
-    <!-- Mermaid.js for ```mermaid code blocks -->
+        <!-- Mermaid.js for ```mermaid code blocks -->
     <script type="module">
-      import mermaid from '[https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs](https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs)';
+      import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
       mermaid.initialize({ startOnLoad: false, theme: 'dark' });
       document.addEventListener('DOMContentLoaded', async () => {
-        const blocks = document.querySelectorAll('pre > code.language-mermaid');
-        blocks.forEach((code) => {
-          const pre = code.parentElement;
+        const blocks = document.querySelectorAll('div.language-mermaid, pre > code.language-mermaid');
+        blocks.forEach((block) => {
           const div = document.createElement('div');
           div.className = 'mermaid';
-          div.textContent = code.textContent;
-          pre.replaceWith(div);
+          div.textContent = block.textContent.trim();
+          block.replaceWith(div);
         });
         await mermaid.run();
       });
     </script>
+
   </body>
 </html>
