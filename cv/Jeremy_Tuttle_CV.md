@@ -9,6 +9,13 @@ Saint Paul, Minnesota | [Download Printable PDF (v3.0)](../assets/docs/Jeremy_Tu
 * **Statistical & Data Engineering:** R (Regression, Ensemble Trees, Censored Weibull Reliability, Tidy data), SQL, Alteryx, Access, Python, Minitab
 * **Standards & Compliance:** ISO 13485, ISO 14971, ISO 10555 (Catheters), ISO 14708 (Active Implants), IEC 60601 Series, 21 CFR Part 11, GAMP 5 / ISO 80002-2, IEC 62304
 
+```mermaid
+flowchart TD
+    A["Requirements & Risk Architecture<br/>Cognition Cockpit · ISO 14971 / 13485"] --> B["Validated Software & Data Integrity<br/>21 CFR Part 11 · GAMP 5 · LIMS"]
+    B --> C["Automated Test & HIL Systems<br/>Arduino Closed-Loop Servo + Python / OpenCV"]
+    C --> D["Censored Reliability & Data Pipelines<br/>SQL · Alteryx · R Weibull · AWS"]
+
+```
 ---
 
 ## Engineering Experience
