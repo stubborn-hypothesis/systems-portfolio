@@ -13,23 +13,65 @@ Trained in Industrial Engineering and hardened in Class II/III medical device R&
 
 ## Systems Architecture Trajectory (`Conflict → Method`)
 
-```mermaid
-timeline
-    title Engineering Progression: Output Controls to Systems Architecture
-    section Precision Manufacturing
-        Heraeus Medical Components : Conflict — High-precision micro-component yield & process drift
-                                   : Method — Statistical process control, tolerance stack-up & root-cause isolation           
-	section Reliability
-		Thermo King / Medtronic : Conflict — Design failure modes, test methods, and legacy data stacks
-								: Method — Cloud-based analytics platforms (Alteryx, Snowflake), automated statistical pipelines and machine learning; DFMEA
-    section Design Controls
-	    Abbott / Boston Scientific : Conflict — Development lifecycle and the predicament of sustaining engineering (“the child is the parent of the adult”)
-                                : Method — Requirements Management software, DFMEA <-> Fault Tree, test method design / development / validation
-    section Active Implantable R&D & AI Governance
-	    Boston Scientific 
-: Conflict — The Age of AI (fast) and implantable hardware design (slow)
-                                   : Method — Requirement tracing workflows defined for humans; gap-finding methods unleashed by machines
-```
+<div class="tilt-stage" id="trajectory-stage">
+  <div class="trajectory-grid">
+    <div class="traj-card card-mfg">
+      <div class="traj-header">Precision Manufacturing</div>
+      <div class="traj-org">Heraeus Medical Components</div>
+      <div class="traj-box conflict">
+        <strong>Conflict</strong>
+        High-precision micro-component yield &amp; process drift
+      </div>
+      <div class="traj-arrow">↓</div>
+      <div class="traj-box method">
+        <strong>Method</strong>
+        Statistical process control, tolerance stack-up &amp; root-cause isolation
+      </div>
+    </div>
+
+    <div class="traj-card card-rel">
+      <div class="traj-header">Reliability Engineering</div>
+      <div class="traj-org">Thermo King / Medtronic</div>
+      <div class="traj-box conflict">
+        <strong>Conflict</strong>
+        Design failure modes, test methods &amp; legacy data stacks
+      </div>
+      <div class="traj-arrow">↓</div>
+      <div class="traj-box method">
+        <strong>Method</strong>
+        Cloud analytics (Alteryx, SQL, R), censored Weibull &amp; DFMEA
+      </div>
+    </div>
+
+    <div class="traj-card card-dc">
+      <div class="traj-header">Design Controls</div>
+      <div class="traj-org">Abbott / Boston Scientific</div>
+      <div class="traj-box conflict">
+        <strong>Conflict</strong>
+        Sustaining vs. NPD lifecycle ("the child is the parent of the adult")
+      </div>
+      <div class="traj-arrow">↓</div>
+      <div class="traj-box method">
+        <strong>Method</strong>
+        Requirements tracing, DFMEA &rarr; FTA &amp; test method validation
+      </div>
+    </div>
+
+    <div class="traj-card card-ai">
+      <div class="traj-header">Active Implantable R&amp;D &amp; AI</div>
+      <div class="traj-org">Boston Scientific</div>
+      <div class="traj-box conflict">
+        <strong>Conflict</strong>
+        Fast-moving AI workflows vs. slow implantable hardware design
+      </div>
+      <div class="traj-arrow">↓</div>
+      <div class="traj-box method">
+        <strong>Method</strong>
+        Human-governed tracing workflows &amp; machine-assisted gap discovery
+      </div>
+    </div>
+  </div>
+</div>
 
 ## Engineering Case Studies
 

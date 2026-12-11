@@ -15,65 +15,222 @@
       };
     </script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+      /* Mermaid diagram cards */
+      .mermaid {
+        background: #0f172a;
+        border: 1px solid #334155;
+        border-radius: 12px;
+        padding: 16px;
+        margin: 20px 0;
+        overflow-x: auto;
+        text-align: center;
+        box-shadow: 0 8px 24px rgba(2, 6, 23, 0.25);
+      }
+      .mermaid svg {
+        display: block;
+        margin: 0 auto;
+        max-width: 100%;
+        width: 100%;
+        height: auto;
+      }
+
+      /* 4-Column Trajectory Grid & Tilt Stage */
+      .tilt-stage {
+        perspective: 1100px;
+        margin: 24px 0;
+      }
+      .trajectory-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 14px;
+        transform-style: preserve-3d;
+        transition: transform 0.14s ease-out;
+        will-change: transform;
+      }
+      @media (max-width: 900px) {
+        .trajectory-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 540px) {
+        .trajectory-grid {
+          display: flex;
+          overflow-x: auto;
+          scroll-snap-type: x mandatory;
+          gap: 12px;
+          padding-bottom: 10px;
+          -webkit-overflow-scrolling: touch;
+        }
+        .traj-card {
+          min-width: 245px;
+          flex: 0 0 82%;
+          scroll-snap-align: center;
+        }
+      }
+      .traj-card {
+        background: #f8fafc;
+        border: 1px solid #cbd5e1;
+        border-radius: 12px;
+        padding: 14px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+      }
+      .traj-header {
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        text-align: center;
+        padding: 10px 8px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+      }
+      .card-mfg .traj-header { background: #1e3a8a; }
+      .card-rel .traj-header { background: #581c87; }
+      .card-dc .traj-header  { background: #701a75; }
+      .card-ai .traj-header  { background: #1e293b; }
+
+      .traj-org {
+        font-weight: 700;
+        font-size: 0.9rem;
+        color: #0f172a;
+        text-align: center;
+        margin-bottom: 10px;
+        padding-bottom: 8px;
+        border-bottom: 2px solid #e2e8f0;
+      }
+      .traj-box {
+        border-radius: 8px;
+        padding: 10px;
+        font-size: 0.82rem;
+        line-height: 1.38;
+        color: #ffffff;
+        text-align: center;
+      }
+      .traj-box strong {
+        display: block;
+        font-size: 0.72rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-bottom: 4px;
+        opacity: 0.92;
+      }
+      .traj-box.conflict {
+        background: #e15759;
+      }
+      .traj-box.method {
+        background: #178596;
+      }
+      .traj-arrow {
+        text-align: center;
+        color: #64748b;
+        font-weight: 700;
+        font-size: 1rem;
+        margin: 6px 0;
+      }
+    </style>
   </head>
   <body>
     <div class="container-lg px-3 my-5 markdown-body">
       {{ content }}
     </div>
-        <!-- Mermaid.js for ```mermaid code blocks -->
-        <style>
-  .mermaid {
-    background: #0f172a;
-    border: 1px solid #334155;
-    border-radius: 12px;
-    padding: 16px;
-    margin: 20px 0;
-    overflow-x: auto;
-    text-align: center;
-    box-shadow: 0 8px 24px rgba(2, 6, 23, 0.25);
-  }
-  .mermaid svg {
-    display: block;
-    margin: 0 auto;
-    max-width: 100%;
-    width: 100%;
-    height: auto;
-  }
-</style>
+
+    <!-- Mermaid.js Renderer -->
     <script type="module">
-  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
-  mermaid.initialize({
-    startOnLoad: false,
-    theme: 'base',
-    securityLevel: 'loose',
-    flowchart: {
-      useMaxWidth: true,
-      htmlLabels: true,
-      curve: 'basis'
-    },
-    themeVariables: {
-      background: '#0f172a',
-      primaryColor: '#1e293b',
-      primaryTextColor: '#f8fafc',
-      primaryBorderColor: '#38bdf8',
-      lineColor: '#94a3b8',
-      secondaryColor: '#1e1b4b',
-      tertiaryColor: '#14332b'
-    }
-  });
+      import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: 'base',
+        securityLevel: 'loose',
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true,
+          curve: 'basis'
+        },
+        themeVariables: {
+          background: '#0f172a',
+          primaryColor: '#1e293b',
+          primaryTextColor: '#f8fafc',
+          primaryBorderColor: '#38bdf8',
+          lineColor: '#94a3b8',
+          secondaryColor: '#1e1b4b',
+          tertiaryColor: '#14332b'
+        }
+      });
 
-  document.addEventListener('DOMContentLoaded', async () => {
-    const blocks = document.querySelectorAll('div.language-mermaid, pre > code.language-mermaid');
-    blocks.forEach((block) => {
-      const div = document.createElement('div');
-      div.className = 'mermaid';
-      div.textContent = block.textContent.trim();
-      block.replaceWith(div);
-    });
-    await mermaid.run();
-  });
-</script>
+      document.addEventListener('DOMContentLoaded', async () => {
+        const blocks = document.querySelectorAll('div.language-mermaid, pre > code.language-mermaid');
+        blocks.forEach((block) => {
+          const div = document.createElement('div');
+          div.className = 'mermaid';
+          div.textContent = block.textContent.trim();
+          block.replaceWith(div);
+        });
+        await mermaid.run();
+      });
+    </script>
 
+    <!-- Longitudinal & Latitudinal Tilt Motion (DeviceOrientation + Pointer Fallback) -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const stage = document.getElementById('trajectory-stage');
+        if (!stage) return;
+        const grid = stage.querySelector('.trajectory-grid');
+        if (!grid) return;
 
+        let motionEnabled = false;
+
+        function applyTilt(rotX, rotY) {
+          const clampedX = Math.max(-7, Math.min(7, rotX));
+          const clampedY = Math.max(-9, Math.min(9, rotY));
+          grid.style.transform = `rotateX(${clampedX.toFixed(2)}deg) rotateY(${clampedY.toFixed(2)}deg)`;
+        }
+
+        function handleOrientation(event) {
+          if (event.beta === null || event.gamma === null) return;
+          motionEnabled = true;
+          // Longitudinal (front-back tilt around ~45 deg resting angle) & Latitudinal (left-right tilt)
+          const rotX = (45 - event.beta) * 0.16;
+          const rotY = event.gamma * 0.22;
+          applyTilt(rotX, rotY);
+        }
+
+        function enableMotion() {
+          if (typeof DeviceOrientationEvent !== 'undefined' &&
+              typeof DeviceOrientationEvent.requestPermission === 'function') {
+            DeviceOrientationEvent.requestPermission()
+              .then((state) => {
+                if (state === 'granted') {
+                  window.addEventListener('deviceorientation', handleOrientation, true);
+                }
+              })
+              .catch(() => {});
+          } else if ('DeviceOrientationEvent' in window) {
+            window.addEventListener('deviceorientation', handleOrientation, true);
+          }
+        }
+
+        // Request iOS sensor permission on first tap anywhere on the stage
+        stage.addEventListener('touchstart', enableMotion, { once: true, passive: true });
+        stage.addEventListener('click', enableMotion, { once: true });
+
+        // Pointer / touch drag fallback when deviceorientation is unavailable
+        stage.addEventListener('pointermove', (e) => {
+          if (motionEnabled) return;
+          const rect = stage.getBoundingClientRect();
+          const normX = ((e.clientX - rect.left) / rect.width) - 0.5;
+          const normY = ((e.clientY - rect.top) / rect.height) - 0.5;
+          applyTilt(-normY * 10, normX * 12);
+        });
+
+        stage.addEventListener('pointerleave', () => {
+          if (!motionEnabled) applyTilt(0, 0);
+        });
+      });
+    </script>
   </body>
 </html>

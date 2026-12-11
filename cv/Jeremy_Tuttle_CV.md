@@ -11,9 +11,17 @@ Saint Paul, Minnesota | [Download Printable PDF (v3.0)](../assets/docs/Jeremy_Tu
 
 ```mermaid
 flowchart TD
-    A["Requirements & Risk Architecture<br/>Cognition Cockpit · ISO 14971 / 13485"] --> B["Validated Software & Data Integrity<br/>21 CFR Part 11 · GAMP 5 · LIMS"]
-    B --> C["Automated Test & HIL Systems<br/>Arduino Closed-Loop Servo + Python / OpenCV"]
-    C --> D["Censored Reliability & Data Pipelines<br/>SQL · Alteryx · R Weibull · AWS"]
+    CORE["Core Competency Model<br/>Industrial Engineering + Medical Device & Data Systems"]
+
+    CORE --> SYS["1. Systems & Design Controls<br/>Requirements Tracing · DFMEA / FTA<br/>Design Verification · TMV"]
+    CORE --> REG["2. Regulatory & Quality Systems<br/>ISO 13485 · ISO 14971 · 21 CFR Part 11<br/>GAMP 5 · IEC 62304 · ISO 10555 / 14708 / 60601"]
+    CORE --> STAT["3. Statistical & Data Engineering<br/>Censored Weibull · Reliability Modeling<br/>SQL · Alteryx · R · Python · Minitab"]
+    CORE --> AI["4. Applied AI & Governance<br/>Workflow Architecture · Model Risk<br/>Structured Change & Traceability"]
+
+    SYS <-->|"Risk & Verification<br/>Alignment"| REG
+    STAT <-->|"Empirical Evidence &<br/>Failure Thresholds"| SYS
+    AI <-->|"Guardrails, Auditability<br/>& Decision Support"| REG
+    STAT -->|"Automated Pipelines &<br/>Analytical Scale"| AI
 
 ```
 ---
