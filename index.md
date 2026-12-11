@@ -74,6 +74,28 @@ Trained in Industrial Engineering and hardened in Class II/III medical device R&
 </div>
 
 ## Engineering Case Studies
+```mermaid
+flowchart TD
+    %% High-Contrast Dark Mode Palette
+    classDef req fill:#1e1b4b,stroke:#818cf8,stroke-width:2px,color:#eef2ff
+    classDef ver fill:#14332b,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef mfg fill:#1e293b,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
+    classDef rel fill:#3b2611,stroke:#f59e0b,stroke-width:2px,color:#fef3c7
+
+    CS1["1. Requirements & Risk Architecture<br/>Case Study 01 · Cognition Cockpit<br/>Bidirectional DI ↔ DFMEA / FTA & Gap Gates"]:::req
+
+    CS4["2. Automated Verification & HIL Metrology<br/>Case Study 04 · Catheter Actuation<br/>Closed-Loop Servo + OpenCV + GAMP 5 TMV"]:::ver
+
+    CS2["3. Manufacturing & Lab Data Integrity<br/>Case Study 02 · Analytical Titration<br/>21 CFR Part 11 · Script Locks & LIMS Sync"]:::mfg
+
+    CS3["4. Post-Market Field Reliability & CAPA<br/>Case Study 03 · Warranty Pipeline<br/>SQL · Alteryx · Censored Weibull (B10 / Beta)"]:::rel
+
+    CS1 -->|"Design Inputs &<br/>Acceptance Criteria"| CS4
+    CS4 -->|"Validated Test Methods &<br/>Release Specifications"| CS2
+    CS2 -->|"Lot Release Quality &<br/>Traceable Production Data"| CS3
+    CS3 ==>|"Field Failure Physics &<br/>CAPA Feedback Loop"| CS1
+
+```
 
 * **[Case Study 01: Hybrid Requirements & Risk Architecture in Cognition Cockpit (CCP)](case-studies/01-cockpit-tracing.md)**  
   *End-to-end bidirectional traceability, DFMEA-driven gap discovery, and pre-verification orphan gating for integrating acquired technology onto a legacy stimulation platform (ISO 14708 / ISO 13485 / ISO 14971).*

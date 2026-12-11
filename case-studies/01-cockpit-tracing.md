@@ -4,6 +4,12 @@
 **Standards & Frameworks:** ISO 14708 | BSCI NPD Process <-> Design Change Sustaining 
 **Tooling:** Cognition Cockpit (CCP), DFMEA / FTA, Statistical Verification Sampling  
 
+### Engineering Impact & Outcomes
+
+- Closed-Loop Traceability: Established bidirectional links between Design Inputs (DI), DFMEA, PHA/FTA, and RCM so changes in risk or reliability propagate directly into requirements.
+- Pre-Verification Defect Catch: Gated entry into verification behind an automated orphan-and-gap check (GAP), catching missing requirements or unmitigated hazards before test execution.
+- Sustaining-to-NPD Alignment: Unified acquired-technology integration onto a legacy stimulation platform under ISO 14708, ISO 13485, and ISO 14971 controls without losing design-history rigor.
+
 ---
 
 ## 1. Executive Context: The "Sustaining" Integration Paradox

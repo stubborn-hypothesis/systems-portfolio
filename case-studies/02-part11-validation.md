@@ -4,6 +4,11 @@
 **Standards & Frameworks:** 21 CFR Part 11 | GAMP 5 | ISO 80002-2 | ISO 13485  
 **Tooling:** Automated Titration Control Software, LIMS, Controlled Document Management System (DMS)  
 
+### Engineering Impact & Outcomes
+
+- End-to-End Runtime Integrity: Enforced approved recipe script checksum verification, read-only recipe locks, and 21 CFR Part 11 electronic signatures prior to automated LIMS data transfer.
+- Structured Failure Containment: Isolated defects through a gated Deviation_Gate and Unit_Testing / Workflow_Testing (IQ/OQ/PQ) lifecycle with explicit boundary and negative fault injection.
+- Audit-Ready Traceability: Mapped User Requirements (URS) across adjacent QMS and LIMS interfaces through VSR_Release under GAMP 5, ISO 80002-2, and ISO 13485 expectations.
 ---
 
 ## 1. Executive Context: Production Gatekeeping & Recipe Integrity

@@ -4,6 +4,11 @@
 **Architecture & Stack:** Python, OpenCV, Arduino Closed-Loop Servo Control, Serial Telemetry  
 **Core Methodologies:** Non-Device Software Lifecycle Control (GAMP 5 / IEC 62304 Principles), Test Method Validation (TMV), Measurement System Analysis (Gage R&R)
 
+### Engineering Impact & Outcomes
+
+- Reduced Operator & Static-Setup Error: Replaced static manual angle/distance checks with closed-loop servo actuation paired with OpenCV kinematic measurement and mechanical settle dwells.
+- Deterministic Fault Safety: Built state-machine guards (System_Init, Baseline_Zeroing, Actuation_Sweep, Safe_Return_Home, Fault_Abort) to halt drive output and log exceptions on serial timeouts, tracking loss, or over-travel.
+- Validation-Ready Method Governance: Aligned bespoke Python/Arduino test software and TMV (IQ/OQ/PQ, reference calibration, and Gage R&R) with GAMP 5 and IEC 62304 principles.
 ---
 
 ## Executive Context

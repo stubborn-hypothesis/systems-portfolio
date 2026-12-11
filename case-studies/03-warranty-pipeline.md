@@ -4,6 +4,11 @@
 **Architecture & Stack:** SQL, Alteryx, Embedded R (Weibull MLE), AWS Data Warehousing  
 **Core Methodologies:** Relational Schema Normalization, Right-Censored Life Data Analysis, Statistical Process & CAPA Escalation
 
+### Engineering Impact & Outcomes
+
+- Eliminated Manual Tool Handoffs: Replaced fragmented Excel and Access trackers and manual Minitab/ReliaSoft exports with a repeatable SQL \rightarrow Alteryx \rightarrow embedded R pipeline writing back to AWS.
+- Unbiased Right-Censoring: Modeled calendar-day exposure across both failed units and active right-censored cohorts relative to a fixed cutoff date, preventing downward life-estimate bias.
+- Earlier Wear-Out & CAPA Visibility: Automated Weibull shape (\beta), scale (\eta), and B_{10} life extraction across commercial transport platforms (Truck, Bus, Rail, Marine) to flag wear-out trends (\beta > 1) for root-cause and CAPA escalation.
 ---
 
 ## Executive Context
