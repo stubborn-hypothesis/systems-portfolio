@@ -83,7 +83,7 @@ No branch may be merged into `main` or tagged for release until all five gates p
 | **`v3.6`** | `26c17a7` (12/8/26) | Rendering Layout Baseline | Initial Mermaid and MathJax HTML layout support (`_layouts/default.html`) |
 | **`v3.7`** | `e10ee6f` (12/8/26) | Layout Extension Fix | Removed `.md` extension from `_layouts/default.html` so Jekyll recognizes the HTML layout |
 | **`v3.8`** | `9f9e595` (12/10/26) | Mermaid Selector & Card Styling | Updated Mermaid block selector and styled diagram containers (`7529a04` followed with `.md` style link cleanup) |
-| **`v3.9`** | `HEAD` / `main` (12/11/26) | Landing Page Tilt Grid | Updated `index.md` progression graph and longitudinal/latitudinal tilt behavior |
-| **`v3.10`** *(next)* | Upon merge to `main` | Governance & Change Control | Formalized `governance/CHANGE_CONTROL.md` (`GOV-CC-001`) documenting repository configuration and release controls |
+| **`v3.9`** | `41b2178 (12/11/26) | Landing Page Tilt Grid | Updated `index.md` progression graph and longitudinal/latitudinal tilt behavior |
+| **`v3.10`** | ‘HEAD’ (12/11/26) | Governance & Change Control | Formalized `governance/CHANGE_CONTROL.md` (`GOV-CC-001`) documenting repository configuration and release controls |
 
 
